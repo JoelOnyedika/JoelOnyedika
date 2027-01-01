@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:22d3ee&height=220&section=header&text=Joel%20Onyedika&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Startup%20Builder&descAlignY=58&animation=fadeIn" alt="Joel Onyedika, Full-Stack Developer and Startup Builder" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:22d3ee&height=220&section=header&text=Joel%20Onyedika&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Startup%20Builder&descAlignY=58&animation=fadeIn" alt="Joel Onyedika, Full-Stack Developer and AI Engineer" />
 
 <div align="center">
 
